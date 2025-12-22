@@ -114,7 +114,5 @@ http://localhost:5173
 ---
 
 
-* Built with ❤️ using Vite + React
-
-```
+ Built with ❤️ using Vite + React
 
