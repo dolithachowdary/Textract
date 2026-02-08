@@ -1,7 +1,7 @@
 
-# PDFConvert
+# Textract
 
-PDFConvert is a modern, browser-based PDF conversion tool built using **Vite + React**.  
+Textract is a modern, browser-based PDF conversion tool built using **Vite + React**.  
 It allows users to upload a PDF and instantly convert it into **HTML, JSON, Markdown, or Outline** formats, with options to **preview, copy, and download** the results.
 
 The entire conversion runs **client-side** using `pdfjs-dist` — no backend required.
